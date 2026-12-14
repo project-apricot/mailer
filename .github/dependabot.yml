@@ -18,6 +18,9 @@ updates:
       microsoft-extensions:
         patterns:
           - "Microsoft.Extensions.*"
+        update-types:
+          - "minor"
+          - "patch"
     ignore:
       - dependency-name: "xunit*"
       - dependency-name: "Microsoft.NET.Test.Sdk"
